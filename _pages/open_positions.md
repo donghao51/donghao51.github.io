@@ -11,7 +11,7 @@ I am actively looking for motivated candidates to join my research group at **EL
 
 ## PhD Positions
 
-I am recruiting **2-3 PhD students** with a strong background in machine learning, computer vision, or related areas. Ideal candidates should have:
+I am recruiting **1 PhD student** with a strong background in machine learning, computer vision, or related areas. Ideal candidates should have:
 
 - A Master's degree (or equivalent) in Computer Science, Electrical Engineering, Mathematics, or a related field
 - Strong programming skills, particularly in Python and PyTorch, with hands-on experience in deep learning
@@ -22,7 +22,7 @@ The positions are typically 4 years in duration and are fully funded, along with
 
 ## Postdoctoral Positions
 
-I am also open to hosting **1-2 postdoctoral researchers**. Candidates with expertise in multimodal learning, foundation models, generative AI, or related areas are especially encouraged to apply. Ideal candidates should have:
+I am also open to hosting **1 postdoctoral researcher**. Candidates with expertise in multimodal learning, foundation models, generative AI, or related areas are especially encouraged to apply. Ideal candidates should have:
 
 - A PhD degree in Computer Science or a related field
 - A strong publication record at top-tier conferences and journals
